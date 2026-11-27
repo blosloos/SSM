@@ -1,8 +1,8 @@
 Package: SSM
 Type: Package
 Title: Sewage treatment plant surface water model 
-Version: 2.7
-Date: 2026-10-15
+Version: 2.8
+Date: 2026-11-27
 Author: Martin Loos, Rebekka Gulde
 Maintainer: Martin Loos <mloos@envibee.ch>
 Description: Catchment-based micropollutant routing model for sewage treatment plants
